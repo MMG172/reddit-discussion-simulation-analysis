@@ -1,0 +1,44 @@
+{
+  "dataset": {
+    "total_rows": 447,
+    "posts": 19,
+    "comments": 428,
+    "unique_authors_all": 328,
+    "unique_commenting_authors": 319,
+    "date_min": "2025-04-16 03:12:20",
+    "date_max": "2025-05-16 08:32:27"
+  },
+  "author_activity": {
+    "mean_comments_per_commenting_author": 1.341692789968652,
+    "median_comments_per_commenting_author": 1.0,
+    "max_comments_by_one_author": 15.0,
+    "pct_authors_with_1_comment": 0.8557993730407524,
+    "pct_authors_with_2_to_3_comments": 0.09090909090909091,
+    "pct_authors_with_4plus_comments": 0.05329153605015674
+  },
+  "reply_structure": {
+    "top_level_count": 197,
+    "nested_count": 231,
+    "top_level_proportion": 0.4602803738317757,
+    "nested_proportion": 0.5397196261682243
+  },
+  "cascade_sizes": {
+    "num_root_posts_with_comments": 13,
+    "mean_comments_per_post": 32.92307692307692,
+    "median_comments_per_post": 5.0,
+    "max_comments_per_post": 149.0
+  },
+  "comment_lengths": {
+    "mean_length": 145.25233644859813,
+    "median_length": 86.0,
+    "p75_length": 185.25,
+    "max_length": 4260.0
+  },
+  "reply_delays_minutes_nested_only": {
+    "count": 231.0,
+    "mean": 482.76984126984127,
+    "median": 56.166666666666664,
+    "p75": 197.75833333333333,
+    "max": 17685.433333333334
+  }
+}

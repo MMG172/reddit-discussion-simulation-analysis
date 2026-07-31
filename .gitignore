@@ -1,0 +1,33 @@
+# Python temporary files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets and credentials
+.env
+.env.*
+*.key
+*.pem
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+
+# Private project material
+reddit-capstone-private-backup/
+*.zip
+
+# Raw and identifiable Reddit data
+met_gala_reddit*.csv
+met_gala_2025_reddit_cleaned.csv
+initialized_agents.csv
+reply_generation_log.csv
+simulation_trial_structure.csv
+
+# Detailed simulation outputs
+*_simulation_output.csv

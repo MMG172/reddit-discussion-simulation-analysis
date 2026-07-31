@@ -1,0 +1,63 @@
+{
+  "notes": {
+    "purpose": "Data-derived suggestions for the next simulation iteration",
+    "empirical_components": [
+      "activity-group proportions",
+      "reply target probabilities",
+      "timestep interpretation",
+      "observed post/reply mix"
+    ],
+    "still_heuristic": [
+      "absolute activation probabilities",
+      "ignore probability",
+      "visibility weights",
+      "total number of agents"
+    ]
+  },
+  "dataset_summary": {
+    "total_rows": 447,
+    "posts": 19,
+    "comments": 428,
+    "unique_authors_all": 328,
+    "unique_commenting_authors": 319,
+    "date_min": "2025-04-16 03:12:20",
+    "date_max": "2025-05-16 08:32:27"
+  },
+  "suggested_activity_groups_for_30_agents": {
+    "counts": {
+      "low": 26,
+      "medium": 3,
+      "high": 1
+    },
+    "proportions": {
+      "low": 0.8557993730407524,
+      "medium": 0.09090909090909091,
+      "high": 0.05329153605015674
+    },
+    "mean_comment_count_by_group": {
+      "low": 1.0,
+      "medium": 2.1379310344827585,
+      "high": 5.470588235294118
+    }
+  },
+  "suggested_reply_target_probs": {
+    "reply_to_post": 0.4602803738317757,
+    "reply_to_comment": 0.5397196261682243
+  },
+  "suggested_timestep_minutes": 60,
+  "median_nested_reply_delay_minutes": 56.166666666666664,
+  "observed_action_mix": {
+    "post_given_observed_action": 0.042505592841163314,
+    "reply_given_observed_action": 0.9574944071588367
+  },
+  "suggested_action_probs_if_active": {
+    "post": 0.04038031319910515,
+    "reply": 0.9096196868008949,
+    "ignore": 0.05
+  },
+  "suggested_text_targets": {
+    "comment_typical_median": 86.0,
+    "comment_typical_upper": 185.25,
+    "comment_max_observed": 4260.0
+  }
+}

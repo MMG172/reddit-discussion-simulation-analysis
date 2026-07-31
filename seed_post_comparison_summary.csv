@@ -1,0 +1,4 @@
+config_name,initial_seed_posts,posts,comments,top_level_replies,nested_replies,sim_num_roots,mean_comments_per_root_post,median_comments_per_root_post,max_comments_per_root_post,ks_statistic,p_value
+seed_8,8,10,270,128,142,9,30.0,31.0,78.0,0.6153846153846154,0.0219613204133328
+seed_10,10,12,270,128,142,9,30.0,13.0,80.0,0.5042735042735043,0.09797354348437941
+seed_13,13,15,270,128,142,11,24.545454545454547,14.0,80.0,0.5244755244755245,0.04820074482882397

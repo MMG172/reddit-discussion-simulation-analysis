@@ -1,0 +1,4 @@
+config_name,posts,comments,top_level_replies,nested_replies,mean_comments_per_root_post,median_comments_per_root_post,max_comments_per_root_post
+baseline,12,256,120,136,42.666666666666664,33.5,88.0
+empirical_action_mix,10,270,128,142,54.0,50.0,126.0
+hybrid_sparse,9,218,92,126,43.6,38.0,88.0

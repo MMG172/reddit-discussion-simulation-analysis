@@ -1,0 +1,4 @@
+config_name,posts,comments,top_level_replies,nested_replies,mean_comments_per_root_post,median_comments_per_root_post,max_comments_per_root_post,top_k,recency_weight,engagement_weight,persona_match_weight
+control,10,270,128,142,54.0,50.0,126.0,3,0.35,0.45,0.2
+softer_engagement,10,270,128,142,30.0,31.0,78.0,5,0.45,0.3,0.25
+wide_attention,10,270,128,142,27.0,25.5,45.0,8,0.5,0.2,0.3
